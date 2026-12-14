@@ -1,6 +1,378 @@
 {
-  "updated": "2026-12-07T18:19:30Z",
+  "updated": "2026-12-15T00:08:54Z",
   "reports": [
+    {
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "generated": "2026-12-15 00:08",
+      "coverage": 7,
+      "warmup": false,
+      "darkhorses": [
+        {
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "stars": 182198,
+          "growth": 23306,
+          "days_seen": 7,
+          "language": "",
+          "first_seen": "2026-12-05",
+          "description": ""
+        },
+        {
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "stars": 25536,
+          "growth": 12167,
+          "days_seen": 6,
+          "language": "Rust",
+          "first_seen": "2026-12-08",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+        },
+        {
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "stars": 63225,
+          "growth": 10853,
+          "days_seen": 7,
+          "language": "C++",
+          "first_seen": "2026-12-06",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+        },
+        {
+          "name": "larpcity/larp",
+          "url": "https://github.com/larpcity/larp",
+          "stars": 16889,
+          "growth": 9768,
+          "days_seen": 7,
+          "language": "HLSL",
+          "first_seen": "2026-12-07",
+          "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
+        },
+        {
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "stars": 100193,
+          "growth": 9654,
+          "days_seen": 7,
+          "language": "",
+          "first_seen": "2026-08-19",
+          "description": ""
+        },
+        {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "stars": 11653,
+          "growth": 8912,
+          "days_seen": 7,
+          "language": "Python",
+          "first_seen": "2026-12-06",
+          "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses."
+        },
+        {
+          "name": "tiann/iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "stars": 12621,
+          "growth": 8742,
+          "days_seen": 4,
+          "language": "C++",
+          "first_seen": "2026-12-10",
+          "description": "Open an app. You're in iOS."
+        },
+        {
+          "name": "skuza-oss/vodka",
+          "url": "https://github.com/skuza-oss/vodka",
+          "stars": 9249,
+          "growth": 8505,
+          "days_seen": 4,
+          "language": "HLSL",
+          "first_seen": "2026-12-10",
+          "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
+        },
+        {
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "stars": 19413,
+          "growth": 7052,
+          "days_seen": 6,
+          "language": "Rust",
+          "first_seen": "2026-12-08",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+        },
+        {
+          "name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "stars": 73027,
+          "growth": 6083,
+          "days_seen": 5,
+          "language": "Python",
+          "first_seen": "2026-12-09",
+          "description": "Hindsight: Agent Memory That Learns"
+        },
+        {
+          "name": "HKUDS/Game-Anything",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "stars": 7285,
+          "growth": 5933,
+          "days_seen": 7,
+          "language": "JavaScript",
+          "first_seen": "2026-12-07",
+          "description": "Game-Anything: Play Games. Learn Anything"
+        },
+        {
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "stars": 13238,
+          "growth": 5891,
+          "days_seen": 7,
+          "language": "Python",
+          "first_seen": "2026-12-05",
+          "description": "Autonomous Hacking Agent for Red Team"
+        },
+        {
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "stars": 23606,
+          "growth": 5061,
+          "days_seen": 7,
+          "language": "TypeScript",
+          "first_seen": "2026-12-05",
+          "description": "The Open Standard for Generative UI"
+        },
+        {
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "stars": 140160,
+          "growth": 4957,
+          "days_seen": 7,
+          "language": "",
+          "first_seen": "2026-12-05",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+        },
+        {
+          "name": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "stars": 41140,
+          "growth": 4944,
+          "days_seen": 4,
+          "language": "Go",
+          "first_seen": "2026-12-10",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+        }
+      ],
+      "onedayers": [
+        {
+          "name": "debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "stars": 124242,
+          "growth": 13401,
+          "days_seen": 1,
+          "language": "Python",
+          "first_seen": "2026-09-01",
+          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+        },
+        {
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "stars": 14437,
+          "growth": 5096,
+          "days_seen": 2,
+          "language": "TypeScript",
+          "first_seen": "2026-12-12",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+        },
+        {
+          "name": "clipy-recorder/clipy",
+          "url": "https://github.com/clipy-recorder/clipy",
+          "stars": 3596,
+          "growth": 3308,
+          "days_seen": 2,
+          "language": "Rust",
+          "first_seen": "2026-11-28",
+          "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it."
+        },
+        {
+          "name": "mrnote-ai/MRNote",
+          "url": "https://github.com/mrnote-ai/MRNote",
+          "stars": 2879,
+          "growth": 2652,
+          "days_seen": 2,
+          "language": "TypeScript",
+          "first_seen": "2026-12-07",
+          "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub)."
+        },
+        {
+          "name": "ybblab/Jiumi",
+          "url": "https://github.com/ybblab/Jiumi",
+          "stars": 2666,
+          "growth": 2191,
+          "days_seen": 1,
+          "language": "Kotlin",
+          "first_seen": "2026-11-19",
+          "description": "揪咪 Jiumi：开源安卓应用行为监测与管理，查看权限访问和网络活动。Android app activity & privacy monitor. No root required."
+        },
+        {
+          "name": "Nutlope/hallmark",
+          "url": "https://github.com/Nutlope/hallmark",
+          "stars": 68281,
+          "growth": 2037,
+          "days_seen": 2,
+          "language": "",
+          "first_seen": "2026-10-24",
+          "description": ""
+        },
+        {
+          "name": "gamingwithhomie/larp",
+          "url": "https://github.com/gamingwithhomie/larp",
+          "stars": 4918,
+          "growth": 1673,
+          "days_seen": 1,
+          "language": "HLSL",
+          "first_seen": "2026-12-06",
+          "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+        },
+        {
+          "name": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma",
+          "stars": 11858,
+          "growth": 1496,
+          "days_seen": 1,
+          "language": "Rust",
+          "first_seen": "2026-12-03",
+          "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+        },
+        {
+          "name": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "stars": 2293,
+          "growth": 1336,
+          "days_seen": 2,
+          "language": "Python",
+          "first_seen": "2026-12-12",
+          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+        },
+        {
+          "name": "anomalyco/blood",
+          "url": "https://github.com/anomalyco/blood",
+          "stars": 1744,
+          "growth": 1081,
+          "days_seen": 2,
+          "language": "",
+          "first_seen": "2026-12-12",
+          "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
+        }
+      ],
+      "newcomers": [
+        {
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "stars": 212024,
+          "growth": 2981,
+          "days_seen": 3,
+          "language": "JavaScript",
+          "first_seen": "2026-12-11",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+        },
+        {
+          "name": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "stars": 83802,
+          "growth": 628,
+          "days_seen": 3,
+          "language": "TypeScript",
+          "first_seen": "2026-12-08",
+          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated"
+        },
+        {
+          "name": "helm/helm",
+          "url": "https://github.com/helm/helm",
+          "stars": 30706,
+          "growth": 62,
+          "days_seen": 2,
+          "language": "Go",
+          "first_seen": "2026-12-08",
+          "description": "The Kubernetes Package Manager"
+        },
+        {
+          "name": "grafana/loki",
+          "url": "https://github.com/grafana/loki",
+          "stars": 29488,
+          "growth": 76,
+          "days_seen": 2,
+          "language": "Go",
+          "first_seen": "2026-12-08",
+          "description": "Like Prometheus, but for logs."
+        },
+        {
+          "name": "rancher/rancher",
+          "url": "https://github.com/rancher/rancher",
+          "stars": 26369,
+          "growth": 238,
+          "days_seen": 3,
+          "language": "Go",
+          "first_seen": "2026-12-08",
+          "description": "Complete container management platform"
+        },
+        {
+          "name": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "stars": 10296,
+          "growth": 317,
+          "days_seen": 3,
+          "language": "Python",
+          "first_seen": "2026-12-11",
+          "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+        },
+        {
+          "name": "zeux/meshoptimizer",
+          "url": "https://github.com/zeux/meshoptimizer",
+          "stars": 9290,
+          "growth": 68,
+          "days_seen": 2,
+          "language": "C++",
+          "first_seen": "2026-12-08",
+          "description": "Mesh optimization library that makes meshes smaller and faster to render"
+        },
+        {
+          "name": "fluxcd/flux2",
+          "url": "https://github.com/fluxcd/flux2",
+          "stars": 8672,
+          "growth": 76,
+          "days_seen": 2,
+          "language": "Go",
+          "first_seen": "2026-12-08",
+          "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit."
+        },
+        {
+          "name": "arjun988/blender-skills",
+          "url": "https://github.com/arjun988/blender-skills",
+          "stars": 7699,
+          "growth": 892,
+          "days_seen": 3,
+          "language": "",
+          "first_seen": "2026-12-11",
+          "description": ""
+        },
+        {
+          "name": "dmtrKovalenko/fframes",
+          "url": "https://github.com/dmtrKovalenko/fframes",
+          "stars": 6798,
+          "growth": 86,
+          "days_seen": 2,
+          "language": "Rust",
+          "first_seen": "2026-12-11",
+          "description": "programmatic video rendering framework that is actually fast"
+        }
+      ],
+      "langs": {
+        "Go": 5,
+        "Python": 4,
+        "Rust": 3,
+        "C++": 3,
+        "HLSL": 2,
+        "JavaScript": 2,
+        "TypeScript": 2
+      }
+    },
     {
       "week_start": "2026-11-30",
       "week_end": "2026-12-06",
@@ -4112,379 +4484,6 @@
         "JavaScript": 4,
         "Go": 3,
         "HTML": 2
-      }
-    },
-    {
-      "week_start": "2026-09-14",
-      "week_end": "2026-09-20",
-      "generated": "2026-09-26 14:08",
-      "coverage": 7,
-      "warmup": false,
-      "darkhorses": [
-        {
-          "name": "browser-use/jev-ultrafast",
-          "url": "https://github.com/browser-use/jev-ultrafast",
-          "stars": 20313,
-          "growth": 19222,
-          "days_seen": 4,
-          "language": "Python",
-          "first_seen": "2026-09-17",
-          "description": "Fastest and cheapest web agent"
-        },
-        {
-          "name": "alibaba/open-code-review",
-          "url": "https://github.com/alibaba/open-code-review",
-          "stars": 41405,
-          "growth": 18459,
-          "days_seen": 7,
-          "language": "Go",
-          "first_seen": "2026-09-13",
-          "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-        },
-        {
-          "name": "cloudflare/security-audit-skill",
-          "url": "https://github.com/cloudflare/security-audit-skill",
-          "stars": 21708,
-          "growth": 15750,
-          "days_seen": 5,
-          "language": "JavaScript",
-          "first_seen": "2026-09-16",
-          "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-        },
-        {
-          "name": "eternity4719/HowToLiveBetter",
-          "url": "https://github.com/eternity4719/HowToLiveBetter",
-          "stars": 16535,
-          "growth": 14729,
-          "days_seen": 5,
-          "language": "HTML",
-          "first_seen": "2026-09-16",
-          "description": "按性价比排序的循证生活指南：长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。"
-        },
-        {
-          "name": "bilawalsidhu/gods-eye-view",
-          "url": "https://github.com/bilawalsidhu/gods-eye-view",
-          "stars": 43162,
-          "growth": 12045,
-          "days_seen": 7,
-          "language": "JavaScript",
-          "first_seen": "2026-08-28",
-          "description": "A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe."
-        },
-        {
-          "name": "tt-a1i/archify",
-          "url": "https://github.com/tt-a1i/archify",
-          "stars": 71871,
-          "growth": 11584,
-          "days_seen": 7,
-          "language": "JavaScript",
-          "first_seen": "2026-08-27",
-          "description": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export."
-        },
-        {
-          "name": "affaan-m/ECC",
-          "url": "https://github.com/affaan-m/ECC",
-          "stars": 267590,
-          "growth": 10117,
-          "days_seen": 7,
-          "language": "JavaScript",
-          "first_seen": "2026-08-22",
-          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
-        },
-        {
-          "name": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "stars": 35555,
-          "growth": 9889,
-          "days_seen": 7,
-          "language": "Python",
-          "first_seen": "2026-09-01",
-          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-        },
-        {
-          "name": "DietrichGebert/ponytail",
-          "url": "https://github.com/DietrichGebert/ponytail",
-          "stars": 146072,
-          "growth": 9049,
-          "days_seen": 4,
-          "language": "JavaScript",
-          "first_seen": "2026-08-26",
-          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
-        },
-        {
-          "name": "JustVugg/colibri",
-          "url": "https://github.com/JustVugg/colibri",
-          "stars": 37570,
-          "growth": 8515,
-          "days_seen": 5,
-          "language": "C",
-          "first_seen": "2026-09-10",
-          "description": "Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦"
-        },
-        {
-          "name": "stablyai/orca",
-          "url": "https://github.com/stablyai/orca",
-          "stars": 78465,
-          "growth": 7635,
-          "days_seen": 4,
-          "language": "",
-          "first_seen": "2026-08-19",
-          "description": ""
-        },
-        {
-          "name": "Tencent/WeKnora",
-          "url": "https://github.com/Tencent/WeKnora",
-          "stars": 30147,
-          "growth": 7364,
-          "days_seen": 7,
-          "language": "Go",
-          "first_seen": "2026-09-11",
-          "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki."
-        },
-        {
-          "name": "ayghri/i-have-adhd",
-          "url": "https://github.com/ayghri/i-have-adhd",
-          "stars": 51249,
-          "growth": 7347,
-          "days_seen": 7,
-          "language": "Python",
-          "first_seen": "2026-08-19",
-          "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output."
-        },
-        {
-          "name": "addyosmani/agent-skills",
-          "url": "https://github.com/addyosmani/agent-skills",
-          "stars": 99122,
-          "growth": 7031,
-          "days_seen": 6,
-          "language": "JavaScript",
-          "first_seen": "2026-08-30",
-          "description": "Production-grade engineering skills for AI coding agents."
-        },
-        {
-          "name": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "stars": 291725,
-          "growth": 5690,
-          "days_seen": 6,
-          "language": "Shell",
-          "first_seen": "2026-04-02",
-          "description": "An agentic skills framework & software development methodology that works."
-        }
-      ],
-      "onedayers": [
-        {
-          "name": "jaredpalmer/kev",
-          "url": "https://github.com/jaredpalmer/kev",
-          "stars": 7066,
-          "growth": 6738,
-          "days_seen": 2,
-          "language": "Python",
-          "first_seen": "2026-09-19",
-          "description": "tiny Jev-like family of decision models built on top of Qwen3.5 you can train and run on your own"
-        },
-        {
-          "name": "earendil-works/pi",
-          "url": "https://github.com/earendil-works/pi",
-          "stars": 105896,
-          "growth": 5778,
-          "days_seen": 2,
-          "language": "TypeScript",
-          "first_seen": "2026-08-19",
-          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
-        },
-        {
-          "name": "robbietilton/Compositor",
-          "url": "https://github.com/robbietilton/Compositor",
-          "stars": 5615,
-          "growth": 3929,
-          "days_seen": 2,
-          "language": "Swift",
-          "first_seen": "2026-09-19",
-          "description": "The Photoshop alternative for Mac"
-        },
-        {
-          "name": "Open-Dev-Society/OpenStock",
-          "url": "https://github.com/Open-Dev-Society/OpenStock",
-          "stars": 18942,
-          "growth": 3187,
-          "days_seen": 2,
-          "language": "TypeScript",
-          "first_seen": "2026-09-19",
-          "description": "OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free."
-        },
-        {
-          "name": "trycua/cua",
-          "url": "https://github.com/trycua/cua",
-          "stars": 25792,
-          "growth": 1848,
-          "days_seen": 2,
-          "language": "HTML",
-          "first_seen": "2026-09-19",
-          "description": "Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation."
-        },
-        {
-          "name": "pacifio/atlas",
-          "url": "https://github.com/pacifio/atlas",
-          "stars": 4712,
-          "growth": 1716,
-          "days_seen": 2,
-          "language": "Rust",
-          "first_seen": "2026-09-02",
-          "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place"
-        },
-        {
-          "name": "bespokelabsai/nimble",
-          "url": "https://github.com/bespokelabsai/nimble",
-          "stars": 1821,
-          "growth": 1633,
-          "days_seen": 2,
-          "language": "Python",
-          "first_seen": "2026-09-19",
-          "description": "Local typed decisions, contrastive data curation, and model evaluation."
-        },
-        {
-          "name": "qingjian-team/qingjian",
-          "url": "https://github.com/qingjian-team/qingjian",
-          "stars": 1701,
-          "growth": 1611,
-          "days_seen": 2,
-          "language": "",
-          "first_seen": "2026-09-13",
-          "description": ""
-        },
-        {
-          "name": "Fission-AI/OpenSpec",
-          "url": "https://github.com/Fission-AI/OpenSpec",
-          "stars": 70384,
-          "growth": 1256,
-          "days_seen": 2,
-          "language": "TypeScript",
-          "first_seen": "2026-09-18",
-          "description": "Spec-driven development (SDD) for AI coding assistants."
-        },
-        {
-          "name": "securo-finance/securo",
-          "url": "https://github.com/securo-finance/securo",
-          "stars": 3553,
-          "growth": 1179,
-          "days_seen": 2,
-          "language": "Python",
-          "first_seen": "2026-08-28",
-          "description": "Open-source personal finance manager. Self-hosted, privacy-first."
-        }
-      ],
-      "newcomers": [
-        {
-          "name": "jamiepine/voicebox",
-          "url": "https://github.com/jamiepine/voicebox",
-          "stars": 54935,
-          "growth": 786,
-          "days_seen": 3,
-          "language": "TypeScript",
-          "first_seen": "2026-09-16",
-          "description": "The open-source AI voice studio. Clone, dictate, create."
-        },
-        {
-          "name": "roboflow/supervision",
-          "url": "https://github.com/roboflow/supervision",
-          "stars": 50857,
-          "growth": 390,
-          "days_seen": 3,
-          "language": "Python",
-          "first_seen": "2026-09-16",
-          "description": "We write your reusable computer vision tools. 💜"
-        },
-        {
-          "name": "cilium/cilium",
-          "url": "https://github.com/cilium/cilium",
-          "stars": 25541,
-          "growth": 249,
-          "days_seen": 3,
-          "language": "Go",
-          "first_seen": "2026-09-17",
-          "description": "eBPF-based Networking, Security, and Observability"
-        },
-        {
-          "name": "NandhaKishorM/laya",
-          "url": "https://github.com/NandhaKishorM/laya",
-          "stars": 24875,
-          "growth": 24795,
-          "days_seen": 3,
-          "language": "Python",
-          "first_seen": "2026-09-18",
-          "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request."
-        },
-        {
-          "name": "tamaratran/fast-jev-compaction",
-          "url": "https://github.com/tamaratran/fast-jev-compaction",
-          "stars": 6881,
-          "growth": 4440,
-          "days_seen": 3,
-          "language": "TypeScript",
-          "first_seen": "2026-09-18",
-          "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim."
-        },
-        {
-          "name": "TencentCloud/Octop",
-          "url": "https://github.com/TencentCloud/Octop",
-          "stars": 4981,
-          "growth": 1711,
-          "days_seen": 3,
-          "language": "Python",
-          "first_seen": "2026-09-17",
-          "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent."
-        },
-        {
-          "name": "Mak5er/AirCard",
-          "url": "https://github.com/Mak5er/AirCard",
-          "stars": 4232,
-          "growth": 3907,
-          "days_seen": 3,
-          "language": "Swift",
-          "first_seen": "2026-09-18",
-          "description": "Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required)"
-        },
-        {
-          "name": "TheoLeeCJ/SemIf",
-          "url": "https://github.com/TheoLeeCJ/SemIf",
-          "stars": 3902,
-          "growth": 2475,
-          "days_seen": 3,
-          "language": "Python",
-          "first_seen": "2026-09-18",
-          "description": "Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe."
-        },
-        {
-          "name": "HazyResearch/ThunderKittens",
-          "url": "https://github.com/HazyResearch/ThunderKittens",
-          "stars": 3726,
-          "growth": 25,
-          "days_seen": 6,
-          "language": "",
-          "first_seen": "2026-09-15",
-          "description": ""
-        },
-        {
-          "name": "rlaope/oh-my-hermes",
-          "url": "https://github.com/rlaope/oh-my-hermes",
-          "stars": 2613,
-          "growth": 419,
-          "days_seen": 3,
-          "language": "Python",
-          "first_seen": "2026-09-15",
-          "description": "All in one plugin for Hermes Agent ⚚ the coding intelligence, a long-term memory system and model optimized workflow packages"
-        }
-      ],
-      "langs": {
-        "Python": 8,
-        "JavaScript": 6,
-        "Go": 3,
-        "TypeScript": 2,
-        "HTML": 1,
-        "C": 1,
-        "Shell": 1,
-        "Swift": 1
       }
     }
   ]
