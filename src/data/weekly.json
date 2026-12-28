@@ -1,6 +1,377 @@
 {
-  "updated": "2026-12-21T15:41:25Z",
+  "updated": "2026-12-28T16:39:18Z",
   "reports": [
+    {
+      "week_start": "2026-12-21",
+      "week_end": "2026-12-27",
+      "generated": "2026-12-28 16:39",
+      "coverage": 7,
+      "warmup": false,
+      "darkhorses": [
+        {
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "stars": 218252,
+          "growth": 19948,
+          "days_seen": 7,
+          "language": "TypeScript",
+          "first_seen": "2026-12-05",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+        },
+        {
+          "name": "the-shop/mitnc",
+          "url": "https://github.com/the-shop/mitnc",
+          "stars": 25637,
+          "growth": 16340,
+          "days_seen": 7,
+          "language": "",
+          "first_seen": "2026-12-20",
+          "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+        },
+        {
+          "name": "anomalyco/blood",
+          "url": "https://github.com/anomalyco/blood",
+          "stars": 17501,
+          "growth": 14835,
+          "days_seen": 7,
+          "language": "",
+          "first_seen": "2026-12-12",
+          "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
+        },
+        {
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "stars": 173286,
+          "growth": 12767,
+          "days_seen": 5,
+          "language": "Python",
+          "first_seen": "2026-12-08",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+        },
+        {
+          "name": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "stars": 40590,
+          "growth": 11883,
+          "days_seen": 7,
+          "language": "Rust",
+          "first_seen": "2026-12-19",
+          "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+        },
+        {
+          "name": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "stars": 45682,
+          "growth": 10207,
+          "days_seen": 7,
+          "language": "Python",
+          "first_seen": "2026-12-15",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+        },
+        {
+          "name": "anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle",
+          "stars": 33920,
+          "growth": 9659,
+          "days_seen": 7,
+          "language": "Rust",
+          "first_seen": "2026-12-19",
+          "description": ""
+        },
+        {
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "stars": 14726,
+          "growth": 8432,
+          "days_seen": 7,
+          "language": "TypeScript",
+          "first_seen": "2026-12-19",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+        },
+        {
+          "name": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "stars": 55469,
+          "growth": 8097,
+          "days_seen": 7,
+          "language": "Go",
+          "first_seen": "2026-12-10",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+        },
+        {
+          "name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "stars": 10790,
+          "growth": 7064,
+          "days_seen": 5,
+          "language": "Python",
+          "first_seen": "2026-12-19",
+          "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+        },
+        {
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "stars": 40731,
+          "growth": 6975,
+          "days_seen": 7,
+          "language": "Rust",
+          "first_seen": "2026-12-08",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+        },
+        {
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "stars": 14184,
+          "growth": 6819,
+          "days_seen": 5,
+          "language": "Python",
+          "first_seen": "2026-12-23",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+        },
+        {
+          "name": "LewisOrton/tailremote",
+          "url": "https://github.com/LewisOrton/tailremote",
+          "stars": 18878,
+          "growth": 6706,
+          "days_seen": 7,
+          "language": "",
+          "first_seen": "2026-12-08",
+          "description": ""
+        },
+        {
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "stars": 112543,
+          "growth": 6227,
+          "days_seen": 6,
+          "language": "TypeScript",
+          "first_seen": "2026-08-19",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone"
+        },
+        {
+          "name": "future-agi/omega",
+          "url": "https://github.com/future-agi/omega",
+          "stars": 6873,
+          "growth": 5791,
+          "days_seen": 7,
+          "language": "TypeScript",
+          "first_seen": "2026-12-13",
+          "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
+        }
+      ],
+      "onedayers": [
+        {
+          "name": "fursonek/smooth",
+          "url": "https://github.com/fursonek/smooth",
+          "stars": 9469,
+          "growth": 5891,
+          "days_seen": 2,
+          "language": "Rust",
+          "first_seen": "2026-12-26",
+          "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+        },
+        {
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "stars": 21722,
+          "growth": 4471,
+          "days_seen": 2,
+          "language": "Python",
+          "first_seen": "2026-12-25",
+          "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+        },
+        {
+          "name": "anomalyco/bloodshot",
+          "url": "https://github.com/anomalyco/bloodshot",
+          "stars": 4893,
+          "growth": 4040,
+          "days_seen": 2,
+          "language": "C",
+          "first_seen": "2026-12-26",
+          "description": "A code-first film studio written in Blood"
+        },
+        {
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "stars": 113043,
+          "growth": 4024,
+          "days_seen": 2,
+          "language": "TypeScript",
+          "first_seen": "2026-09-07",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+        },
+        {
+          "name": "ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "stars": 82373,
+          "growth": 4016,
+          "days_seen": 2,
+          "language": "Dart",
+          "first_seen": "2026-12-26",
+          "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+        },
+        {
+          "name": "context-dot-dev/blood-browser",
+          "url": "https://github.com/context-dot-dev/blood-browser",
+          "stars": 3582,
+          "growth": 2905,
+          "days_seen": 2,
+          "language": "JavaScript",
+          "first_seen": "2026-12-26",
+          "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+        },
+        {
+          "name": "debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "stars": 133605,
+          "growth": 2658,
+          "days_seen": 2,
+          "language": "Python",
+          "first_seen": "2026-09-01",
+          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+        },
+        {
+          "name": "meta/astryx",
+          "url": "https://github.com/meta/astryx",
+          "stars": 37915,
+          "growth": 2158,
+          "days_seen": 1,
+          "language": "TypeScript",
+          "first_seen": "2026-11-08",
+          "description": "An open source design system that's fully customizable and agent ready"
+        },
+        {
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "stars": 9619,
+          "growth": 2069,
+          "days_seen": 2,
+          "language": "Python",
+          "first_seen": "2026-12-26",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        },
+        {
+          "name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "stars": 25331,
+          "growth": 1995,
+          "days_seen": 1,
+          "language": "Python",
+          "first_seen": "2026-11-20",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+        }
+      ],
+      "newcomers": [
+        {
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "stars": 129538,
+          "growth": 864,
+          "days_seen": 3,
+          "language": "TypeScript",
+          "first_seen": "2026-12-23",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+        },
+        {
+          "name": "mlflow/mlflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "stars": 30670,
+          "growth": 891,
+          "days_seen": 3,
+          "language": "Python",
+          "first_seen": "2026-12-24",
+          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+        },
+        {
+          "name": "google/skills",
+          "url": "https://github.com/google/skills",
+          "stars": 27559,
+          "growth": 709,
+          "days_seen": 3,
+          "language": "Python",
+          "first_seen": "2026-12-23",
+          "description": "Agent Skills for Google products and technologies"
+        },
+        {
+          "name": "anomalyco/rune",
+          "url": "https://github.com/anomalyco/rune",
+          "stars": 14723,
+          "growth": 1028,
+          "days_seen": 3,
+          "language": "Rust",
+          "first_seen": "2026-12-22",
+          "description": "Rune: Native UI framework"
+        },
+        {
+          "name": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "stars": 12572,
+          "growth": 3075,
+          "days_seen": 3,
+          "language": "Python",
+          "first_seen": "2026-12-23",
+          "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+        },
+        {
+          "name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "stars": 11484,
+          "growth": 1855,
+          "days_seen": 3,
+          "language": "JavaScript",
+          "first_seen": "2026-12-25",
+          "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+        },
+        {
+          "name": "yetone/alma",
+          "url": "https://github.com/yetone/alma",
+          "stars": 7317,
+          "growth": 4601,
+          "days_seen": 3,
+          "language": "Go",
+          "first_seen": "2026-12-25",
+          "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+        },
+        {
+          "name": "wondelai/skills",
+          "url": "https://github.com/wondelai/skills",
+          "stars": 4349,
+          "growth": 458,
+          "days_seen": 3,
+          "language": "",
+          "first_seen": "2026-12-25",
+          "description": ""
+        },
+        {
+          "name": "anthropics/crypto-notes",
+          "url": "https://github.com/anthropics/crypto-notes",
+          "stars": 2698,
+          "growth": 64,
+          "days_seen": 2,
+          "language": "Lean",
+          "first_seen": "2026-12-26",
+          "description": ""
+        },
+        {
+          "name": "zhojyu/nedo",
+          "url": "https://github.com/zhojyu/nedo",
+          "stars": 2660,
+          "growth": 28,
+          "days_seen": 2,
+          "language": "Python",
+          "first_seen": "2026-12-25",
+          "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver."
+        }
+      ],
+      "langs": {
+        "Python": 8,
+        "TypeScript": 5,
+        "Rust": 4,
+        "Go": 2,
+        "JavaScript": 1,
+        "Lean": 1
+      }
+    },
     {
       "week_start": "2026-12-14",
       "week_end": "2026-12-20",
@@ -4113,381 +4484,6 @@
         "Swift": 1,
         "JavaScript": 1,
         "Go": 1
-      }
-    },
-    {
-      "week_start": "2026-09-28",
-      "week_end": "2026-10-04",
-      "generated": "2026-10-05 15:29",
-      "coverage": 7,
-      "warmup": false,
-      "darkhorses": [
-        {
-          "name": "eternity4719/HowToLiveBetter",
-          "url": "https://github.com/eternity4719/HowToLiveBetter",
-          "stars": 41441,
-          "growth": 21387,
-          "days_seen": 7,
-          "language": "HTML",
-          "first_seen": "2026-09-16",
-          "description": "按性价比排序的循证生活指南：长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。"
-        },
-        {
-          "name": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "stars": 53301,
-          "growth": 14298,
-          "days_seen": 7,
-          "language": "Python",
-          "first_seen": "2026-09-01",
-          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-        },
-        {
-          "name": "Niko1221/Strata",
-          "url": "https://github.com/Niko1221/Strata",
-          "stars": 11710,
-          "growth": 11404,
-          "days_seen": 7,
-          "language": "C++",
-          "first_seen": "2026-09-27",
-          "description": "Qwen3.8-Flash-Next (125B MoE) on a 8GB+ NVIDIA GPU: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input."
-        },
-        {
-          "name": "vectorize-io/hindsight",
-          "url": "https://github.com/vectorize-io/hindsight",
-          "stars": 45593,
-          "growth": 9784,
-          "days_seen": 7,
-          "language": "Python",
-          "first_seen": "2026-09-24",
-          "description": "Hindsight: Agent Memory That Learns"
-        },
-        {
-          "name": "DietrichGebert/ponytail",
-          "url": "https://github.com/DietrichGebert/ponytail",
-          "stars": 155176,
-          "growth": 8573,
-          "days_seen": 6,
-          "language": "JavaScript",
-          "first_seen": "2026-08-26",
-          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
-        },
-        {
-          "name": "paperclipai/paperclip",
-          "url": "https://github.com/paperclipai/paperclip",
-          "stars": 97285,
-          "growth": 8453,
-          "days_seen": 7,
-          "language": "TypeScript",
-          "first_seen": "2026-09-25",
-          "description": "The open-source app everyone uses to manage agents at work"
-        },
-        {
-          "name": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "stars": 275497,
-          "growth": 5676,
-          "days_seen": 4,
-          "language": "Shell",
-          "first_seen": "2026-08-19",
-          "description": "Skills for Real Engineers. Straight from my .agents directory."
-        },
-        {
-          "name": "cdyforever/how-to-live-better",
-          "url": "https://github.com/cdyforever/how-to-live-better",
-          "stars": 7486,
-          "growth": 5457,
-          "days_seen": 7,
-          "language": "HTML",
-          "first_seen": "2026-09-23",
-          "description": "《高性价比人生指南》全书 528 条的在线单页阅读版：手机可读、可搜索、零依赖、支持离线"
-        },
-        {
-          "name": "pbakaus/impeccable",
-          "url": "https://github.com/pbakaus/impeccable",
-          "stars": 76497,
-          "growth": 5218,
-          "days_seen": 5,
-          "language": "JavaScript",
-          "first_seen": "2026-09-23",
-          "description": "The design language that makes your AI harness better at design."
-        },
-        {
-          "name": "rohitg00/ai-engineering-from-scratch",
-          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "stars": 64073,
-          "growth": 5182,
-          "days_seen": 7,
-          "language": "Python",
-          "first_seen": "2026-08-25",
-          "description": "Learn it. Build it. Ship it for others."
-        },
-        {
-          "name": "tt-a1i/archify",
-          "url": "https://github.com/tt-a1i/archify",
-          "stars": 77640,
-          "growth": 5043,
-          "days_seen": 7,
-          "language": "",
-          "first_seen": "2026-08-27",
-          "description": ""
-        },
-        {
-          "name": "affaan-m/ECC",
-          "url": "https://github.com/affaan-m/ECC",
-          "stars": 273105,
-          "growth": 4914,
-          "days_seen": 6,
-          "language": "JavaScript",
-          "first_seen": "2026-08-22",
-          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
-        },
-        {
-          "name": "heygen-com/hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "stars": 56888,
-          "growth": 4886,
-          "days_seen": 5,
-          "language": "TypeScript",
-          "first_seen": "2026-09-07",
-          "description": "Write HTML. Render video. Built for agents."
-        },
-        {
-          "name": "NandhaKishorM/laya",
-          "url": "https://github.com/NandhaKishorM/laya",
-          "stars": 30756,
-          "growth": 4332,
-          "days_seen": 7,
-          "language": "Python",
-          "first_seen": "2026-09-18",
-          "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request."
-        },
-        {
-          "name": "mvschwarz/openrig",
-          "url": "https://github.com/mvschwarz/openrig",
-          "stars": 5028,
-          "growth": 4330,
-          "days_seen": 7,
-          "language": "TypeScript",
-          "first_seen": "2026-09-27",
-          "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work."
-        }
-      ],
-      "onedayers": [
-        {
-          "name": "Panniantong/Agent-Reach",
-          "url": "https://github.com/Panniantong/Agent-Reach",
-          "stars": 91152,
-          "growth": 6252,
-          "days_seen": 2,
-          "language": "Python",
-          "first_seen": "2026-09-15",
-          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
-        },
-        {
-          "name": "JuliusBrussee/caveman",
-          "url": "https://github.com/JuliusBrussee/caveman",
-          "stars": 109617,
-          "growth": 5987,
-          "days_seen": 2,
-          "language": "Go",
-          "first_seen": "2026-08-21",
-          "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman."
-        },
-        {
-          "name": "calesthio/OpenMontage",
-          "url": "https://github.com/calesthio/OpenMontage",
-          "stars": 63373,
-          "growth": 4710,
-          "days_seen": 1,
-          "language": "Python",
-          "first_seen": "2026-08-28",
-          "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio."
-        },
-        {
-          "name": "coreyhaines31/marketingskills",
-          "url": "https://github.com/coreyhaines31/marketingskills",
-          "stars": 53188,
-          "growth": 2884,
-          "days_seen": 2,
-          "language": "JavaScript",
-          "first_seen": "2026-09-07",
-          "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
-        },
-        {
-          "name": "NationalSecurityAgency/ghidra",
-          "url": "https://github.com/NationalSecurityAgency/ghidra",
-          "stars": 80651,
-          "growth": 2022,
-          "days_seen": 1,
-          "language": "Java",
-          "first_seen": "2026-08-28",
-          "description": "Ghidra is a software reverse engineering (SRE) framework"
-        },
-        {
-          "name": "addyosmani/agent-skills",
-          "url": "https://github.com/addyosmani/agent-skills",
-          "stars": 101286,
-          "growth": 1965,
-          "days_seen": 2,
-          "language": "JavaScript",
-          "first_seen": "2026-08-30",
-          "description": "Production-grade engineering skills for AI coding agents."
-        },
-        {
-          "name": "byoungd/up",
-          "url": "https://github.com/byoungd/up",
-          "stars": 66502,
-          "growth": 1497,
-          "days_seen": 2,
-          "language": "JavaScript",
-          "first_seen": "2026-09-29",
-          "description": "An advanced guide which might benefit you a lot 🎉 . 韩先凯的人生进阶指南 人生进阶指南 离谱的人生 人生进阶 AI学习 AI指南 韩先凯的AI学习指南 英语学习指南/英语学习教程/英语学习/学英语"
-        },
-        {
-          "name": "linguo2625469/workbuddy2api-panel",
-          "url": "https://github.com/linguo2625469/workbuddy2api-panel",
-          "stars": 1902,
-          "growth": 1415,
-          "days_seen": 2,
-          "language": "Go",
-          "first_seen": "2026-09-13",
-          "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支"
-        },
-        {
-          "name": "google/ax",
-          "url": "https://github.com/google/ax",
-          "stars": 12935,
-          "growth": 1322,
-          "days_seen": 1,
-          "language": "Go",
-          "first_seen": "2026-09-22",
-          "description": "Google's open agentic orchestration runtime"
-        },
-        {
-          "name": "google/skills",
-          "url": "https://github.com/google/skills",
-          "stars": 20807,
-          "growth": 1286,
-          "days_seen": 1,
-          "language": "Python",
-          "first_seen": "2026-09-01",
-          "description": "Agent Skills for Google products and technologies"
-        }
-      ],
-      "newcomers": [
-        {
-          "name": "flutter/flutter",
-          "url": "https://github.com/flutter/flutter",
-          "stars": 179320,
-          "growth": 84,
-          "days_seen": 3,
-          "language": "Dart",
-          "first_seen": "2026-10-02",
-          "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
-        },
-        {
-          "name": "elastic/elasticsearch",
-          "url": "https://github.com/elastic/elasticsearch",
-          "stars": 78170,
-          "growth": 92,
-          "days_seen": 3,
-          "language": "Java",
-          "first_seen": "2026-09-29",
-          "description": "Free and Open Source, Distributed, RESTful Search Engine"
-        },
-        {
-          "name": "HunxByts/GhostTrack",
-          "url": "https://github.com/HunxByts/GhostTrack",
-          "stars": 17060,
-          "growth": 546,
-          "days_seen": 3,
-          "language": "Python",
-          "first_seen": "2026-10-02",
-          "description": "Useful tool to track location or mobile number"
-        },
-        {
-          "name": "tile-ai/tilelang",
-          "url": "https://github.com/tile-ai/tilelang",
-          "stars": 8380,
-          "growth": 214,
-          "days_seen": 3,
-          "language": "Python",
-          "first_seen": "2026-10-02",
-          "description": "Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels"
-        },
-        {
-          "name": "pablostanley/yoinks",
-          "url": "https://github.com/pablostanley/yoinks",
-          "stars": 4449,
-          "growth": 1384,
-          "days_seen": 3,
-          "language": "TypeScript",
-          "first_seen": "2026-10-02",
-          "description": "yoink any video from your terminal. no shady ads."
-        },
-        {
-          "name": "cs341-illinois/coursebook",
-          "url": "https://github.com/cs341-illinois/coursebook",
-          "stars": 3704,
-          "growth": 1072,
-          "days_seen": 3,
-          "language": "TeX",
-          "first_seen": "2026-09-29",
-          "description": "Open Source Introductory Systems Programming Textbook for the University of Illinois"
-        },
-        {
-          "name": "CopilotKit/OpenDots",
-          "url": "https://github.com/CopilotKit/OpenDots",
-          "stars": 3288,
-          "growth": 2669,
-          "days_seen": 3,
-          "language": "TypeScript",
-          "first_seen": "2026-10-02",
-          "description": "Your always-on AI coworkers that move between text, calls, and Slack."
-        },
-        {
-          "name": "RubinLabs26/ISpotify",
-          "url": "https://github.com/RubinLabs26/ISpotify",
-          "stars": 1901,
-          "growth": 0,
-          "days_seen": 4,
-          "language": "Python",
-          "first_seen": "2026-10-01",
-          "description": "Local-first desktop music search, playlist, download, and playback app for Windows and Linux"
-        },
-        {
-          "name": "CAPCOM-TD-OSS/REDox",
-          "url": "https://github.com/CAPCOM-TD-OSS/REDox",
-          "stars": 1037,
-          "growth": 814,
-          "days_seen": 3,
-          "language": "C#",
-          "first_seen": "2026-10-02",
-          "description": "High-performance, token-based structured data engine for .NET. A core component of REX, the technology behind CAPCOM's next-generation game engine."
-        },
-        {
-          "name": "echris6/motion-video-kit",
-          "url": "https://github.com/echris6/motion-video-kit",
-          "stars": 971,
-          "growth": 310,
-          "days_seen": 3,
-          "language": "",
-          "first_seen": "2026-10-01",
-          "description": ""
-        }
-      ],
-      "langs": {
-        "Python": 7,
-        "TypeScript": 5,
-        "JavaScript": 3,
-        "HTML": 2,
-        "C++": 1,
-        "Shell": 1,
-        "Dart": 1,
-        "Java": 1,
-        "TeX": 1,
-        "C#": 1
       }
     }
   ]
